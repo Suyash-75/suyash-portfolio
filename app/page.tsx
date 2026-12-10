@@ -17,7 +17,7 @@ const socials = [
   { label: 'GitHub', href: 'https://github.com/Suyash-75', mark: 'GitHub' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/suyashpandey7/', mark: 'LinkedIn' },
   { label: 'Instagram', href: 'https://www.instagram.com/suyashpandey_7/', mark: 'Instagram' },
-  { label: 'LeetCode', href: 'https://leetcode.com/u/Suyash%207P/', mark: 'LeetCode' },
+  { label: 'LeetCode', href: 'https://leetcode.com/u/Suyash_7P/', mark: 'LeetCode' },
 ];
 
 export default function Portfolio() {
