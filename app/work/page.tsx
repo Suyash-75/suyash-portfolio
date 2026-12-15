@@ -1,10 +1,12 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
+import { featuredProjects } from '@/lib/featured-projects';
 
 const projects = [
   { year: '2026', title: 'Pulse Analytics', description: 'Real-time data tracking dashboard with live metric cards, activity charts, metric management, and Supabase database status monitoring.', tech: ['React', 'Supabase', 'PostgreSQL', 'Vercel'], href: 'https://pulse-analytics-sage.vercel.app/' },
   { year: '2026', title: 'Toxic Comment Detection System', description: 'Machine learning system for identifying toxic and non-toxic comments using NLP and text feature extraction.', tech: ['Python', 'Scikit-learn', 'NLP', 'Pandas'] },
   { year: '2025', title: 'Real-Time Chat Application', description: 'Instant messaging application with WebSocket communication and persistent MySQL message storage.', tech: ['Java', 'WebSocket', 'MySQL'] },
+  ...featuredProjects,
 ];
 
 export default function WorkPage() {

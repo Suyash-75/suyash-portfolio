@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { ArrowDownRight, ArrowUpRight, Mail } from 'lucide-react';
 
 type Project = {
-  id: number;
+  id: number | string;
   title: string;
   description: string;
   tech: string[];
